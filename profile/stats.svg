@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Status GitHub Mateus Silva de Oliveira, Rank: C</title>
+        <title id="titleId">Status GitHub Mateus Silva de Oliveira, Rank: C+</title>
         <desc id="descId">Total de estrelas: 3, Total de Commits  : 578, Total de PRs: 0, Total de Issues: 0, Contribuiu para (ano passado): 0</desc>
         <style>
           .header {
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 220.1914751299482;
+        stroke-dashoffset: 219.86926049881077;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          C
+          C+
         </text>
       
         </g>
